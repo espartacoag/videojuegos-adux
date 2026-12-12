@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videojuegos ADUX</title>
+<meta name="description" content="Cinco videojuegos escolares del Proyecto ADUX: de Python en la terminal a juegos web hechos con IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#100d1a;--panel:#1a1628;--line:rgba(255,255,255,.12);--ink:#f3f0ff;--mut:#a9a2c4;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 0%,rgba(216,180,254,.16),transparent 45%),radial-gradient(circle at 90% 10%,rgba(0,240,255,.12),transparent 40%),var(--bg);color:var(--ink);font:17px/1.5 Fredoka,system-ui,sans-serif}
+header{max-width:1100px;margin:0 auto;padding:56px 24px 28px;text-align:center}
+.tag{display:inline-block;font:700 12px/1 "JetBrains Mono",monospace;letter-spacing:2px;color:#120e1f;background:#fcd34d;padding:7px 12px;border-radius:999px}
+h1{margin:16px 0 8px;font-size:clamp(34px,6vw,58px);line-height:1.05;font-weight:700}
+h1 span{background:linear-gradient(90deg,#d8b4fe,#7cc4ff,#5eead4,#ff4fd8);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:0 auto;max-width:620px;color:var(--mut);font-size:18px}
+main{max-width:1100px;margin:0 auto;padding:12px 24px 48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{--acc:#fff;position:relative;display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:18px;background:var(--panel);border:1px solid var(--line);color:inherit;text-decoration:none;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--acc)}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 16px 40px color-mix(in srgb,var(--acc) 25%,transparent);outline:none}
+.icon{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:30px;background:color-mix(in srgb,var(--acc) 18%,transparent);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent)}
+.card h2{margin:4px 0 0;font-size:26px;line-height:1.1}
+.card p{margin:0;color:var(--mut);flex:1}
+.go{align-self:flex-start;margin-top:8px;font-weight:600;color:#120e1f;background:var(--acc);padding:9px 18px;border-radius:12px}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:0 24px 40px}
+footer code{font-family:"JetBrains Mono",monospace;color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">PROYECTO ADUX</span>
+  <h1>Nuestros <span>videojuegos</span></h1>
+  <p>Cinco juegos que empezaron como programas de Python en la terminal y se convirtieron en juegos web con ayuda de IA. Cada uno trae la versión terminal, el juego y su tríptico.</p>
+</header>
+<main>
+  <a class="card" href="adivina-el-numero.html" style="--acc:#d8b4fe">
+    <div class="icon" aria-hidden="true">🔢</div>
+    <h2>Adivina el Número</h2>
+    <p>De Python en la terminal a un juego web con niveles, modo Vs amigo y Vs IA.</p>
+    <span class="go">Jugar →</span>
+  </a>
+  <a class="card" href="ahorcado.html" style="--acc:#7cc4ff">
+    <div class="icon" aria-hidden="true">🦸</div>
+    <h2>Ahorcado</h2>
+    <p>El clásico de adivinar la palabra letra por letra, de Python a la web.</p>
+    <span class="go">Jugar →</span>
+  </a>
+  <a class="card" href="ritmox.html" style="--acc:#ff4fd8">
+    <div class="icon" aria-hidden="true">🎵</div>
+    <h2>Ritmox</h2>
+    <p>El juego de ritmo que nació en 15 líneas de Python: notas de neón que caen al compás.</p>
+    <span class="go">Jugar →</span>
+  </a>
+  <a class="card" href="aventura-submarina.html" style="--acc:#5eead4">
+    <div class="icon" aria-hidden="true">🤿</div>
+    <h2>Aventura Submarina</h2>
+    <p>De un tablero de texto a un juego 2D: esquiva tiburones y junta tesoros en el fondo del mar.</p>
+    <span class="go">Jugar →</span>
+  </a>
+  <a class="card" href="nexo.html" style="--acc:#00f0ff">
+    <div class="icon" aria-hidden="true">🃏</div>
+    <h2>NEXO</h2>
+    <p>Un juego de cartas tipo UNO, de Python a 2099, contra los bots Paquito y Juanito.</p>
+    <span class="go">Jugar →</span>
+  </a>
+</main>
+<footer>Hecho con <code>Python</code> · <code>HTML</code> · <code>Claude</code></footer>
+</body>
+</html>
